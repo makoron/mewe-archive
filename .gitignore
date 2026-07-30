@@ -1,0 +1,14 @@
+# Node
+node_modules/
+
+# Playwright Chrome Profile
+browser-profile/
+
+# Archive output
+output/
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
